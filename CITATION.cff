@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "COVID-19 Symptom Classification with k-Nearest Neighbours and Logistic Regression"
+abstract: "k-nearest neighbours and logistic regression predict a COVID-19 test result from patient symptoms in a synthetic dataset."
+type: software
+authors:
+  - family-names: Bhandari
+    given-names: Aavash
+    affiliation: "Seoul Christian University"
+repository-code: "https://github.com/aavashbhandari778-tech/covid-symptoms-knn-logistic-regression"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - machine-learning
+  - classification
+  - scikit-learn
+  - logistic-regression
